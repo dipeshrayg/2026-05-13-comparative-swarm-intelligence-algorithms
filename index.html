@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A detailed analysis and comparison of swarm intelligence algorithms, focusing on their applications and performance metrics.">
+    <title>Comparative Analysis of Swarm Intelligence Algorithms</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #35424a;
+            color: #ffffff;
+            padding: 10px 0;
+        }
+        header h1 {
+            text-align: center;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav ul li a:hover, nav ul li a.active {
+            background: #e8491d;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin: 20px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background: #35424a;
+            color: white;
+        }
+        .highlight {
+            background-color: #eaeaea;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #35424a;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f4f4f4;
+        }
+        #graph-container {
+            margin: 20px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        #graph-canvas {
+            width: 100%;
+            height: 400px;
+            border: 1px solid #ddd;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Comparative Analysis of Swarm Intelligence Algorithms</h1>
+        <nav>
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#ant-colony-optimization">Ant Colony Optimization</a></li>
+                <li><a href="#particle-swarm-optimization">Particle Swarm Optimization</a></li>
+                <li><a href="#bee-algorithm">Bee Algorithm</a></li>
+                <li><a href="#comparison">Comparison</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <p>Swarm intelligence algorithms are inspired by the collective behavior of decentralized, self-organized systems, such as ant colonies, bird flocking, and fish schooling. These algorithms are widely used in optimization problems across various industries.</p>
+            <p>This document provides a comprehensive analysis of three major swarm intelligence algorithms: Ant Colony Optimization, Particle Swarm Optimization, and the Bee Algorithm. We will compare their characteristics, performance, and practical applications in real-world scenarios.</p>
+        </section>
+
+        <section id="ant-colony-optimization">
+            <h2>Ant Colony Optimization</h2>
+            <article>
+                <p><strong>Ant Colony Optimization (ACO)</strong> is inspired by the foraging behavior of ants. It uses probabilistic techniques to solve computational problems which can be reduced to finding good paths through graphs.</p>
+                <a href="ant-colony-optimization.md">Read more...</a>
+            </article>
+        </section>
+
+        <section id="particle-swarm-optimization">
+            <h2>Particle Swarm Optimization</h2>
+            <article>
+                <p><strong>Particle Swarm Optimization (PSO)</strong> is inspired by the social behavior of bird flocking and fish schooling. It is a population-based algorithm for optimizing nonlinear functions.</p>
+                <a href="particle-swarm-optimization.md">Read more...</a>
+            </article>
+        </section>
+
+        <section id="bee-algorithm">
+            <h2>Bee Algorithm</h2>
+            <article>
+                <p><strong>Bee Algorithm</strong> is inspired by the foraging behavior of honeybees. It is used for solving optimization problems by emulating the way bees search for food sources.</p>
+                <a href="bee-algorithm.md">Read more...</a>
+            </article>
+        </section>
+
+        <section id="comparison">
+            <h2>Comparison of Algorithms</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Algorithm</th>
+                        <th>Strengths</th>
+                        <th>Weaknesses</th>
+                        <th>Applications</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ant Colony Optimization</td>
+                        <td>Effective for graph-based problems</td>
+                        <td>High computational cost</td>
+                        <td>Routing, TSP</td>
+                    </tr>
+                    <tr>
+                        <td>Particle Swarm Optimization</td>
+                        <td>Simple implementation, fast convergence</td>
+                        <td>Susceptible to local optima</td>
+                        <td>Nonlinear optimization</td>
+                    </tr>
+                    <tr>
+                        <td>Bee Algorithm</td>
+                        <td>Flexible search mechanism</td>
+                        <td>Parameter tuning required</td>
+                        <td>Optimization, pattern recognition</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="graph-container">
+            <h2>Performance Graph</h2>
+            <canvas id="graph-canvas"></canvas>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusion</h2>
+            <p>This document has analyzed and compared various swarm intelligence algorithms, providing insights into their strengths, weaknesses, and applications. By studying these algorithms, we can better understand how nature-inspired systems can be utilized to solve complex problems in diverse fields.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2023 Comparative Swarm Intelligence Analysis. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('nav ul li a');
+            const sections = document.querySelectorAll('section');
+            const tableRows = document.querySelectorAll('table tbody tr');
+
+            let previouslyHighlightedRow = null;
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.offsetHeight;
+                    if (pageYOffset >= sectionTop - sectionHeight / 3) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Table interaction for performance metrics
+            tableRows.forEach(row => {
+                row.addEventListener('click', () => {
+                    if (previouslyHighlightedRow) {
+                        previouslyHighlightedRow.classList.remove('highlight');
+                    }
+                    previouslyHighlightedRow = row;
+                    row.classList.add('highlight');
+                });
+            });
+
+            // Graph interaction functionality
+            const graphElement = document.getElementById('graph-canvas');
+            graphElement.width = graphElement.offsetWidth;
+            graphElement.height = 400;
+            const ctx = graphElement.getContext('2d');
+            let zoom = 1;
+            let graphData = [
+                { x: 50, y: 200, label: 'Point A' },
+                { x: 150, y: 100, label: 'Point B' },
+                { x: 250, y: 300, label: 'Point C' }
+            ];
+
+            const drawGraph = () => {
+                ctx.clearRect(0, 0, graphElement.width, graphElement.height);
+                ctx.save();
+                ctx.scale(zoom, zoom);
+
+                // Draw axes
+                ctx.strokeStyle = 'black';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(40, 360); // x-axis
+                ctx.lineTo(40, 40);
+                ctx.lineTo(400, 40); // y-axis
+                ctx.stroke();
+
+                // Draw grid
+                ctx.strokeStyle = '#ccc';
+                ctx.lineWidth = 1;
+                for (let i = 40; i <= graphElement.width; i += 40) {
+                    ctx.beginPath();
+                    ctx.moveTo(i, 40);
+                    ctx.lineTo(i, 360);
+                    ctx.stroke();
+                }
+                for (let j = 40; j <= graphElement.height; j += 40) {
+                    ctx.beginPath();
+                    ctx.moveTo(40, j);
+                    ctx.lineTo(400, j);
+                    ctx.stroke();
+                }
+
+                // Plot data points
+                graphData.forEach(point => {
+                    ctx.beginPath();
+                    ctx.arc(point.x, graphElement.height - point.y, 5, 0, 2 * Math.PI);
+                    ctx.fillStyle = 'blue';
+                    ctx.fill();
+                    ctx.font = '12px Arial';
+                    ctx.fillText(point.label, point.x + 10, graphElement.height - point.y);
+                });
+
+                ctx.restore();
+            };
+
+            drawGraph();
+
+            graphElement.addEventListener('wheel', (event) => {
+                event.preventDefault();
+                zoom += event.deltaY * -0.01;
+                zoom = Math.min(Math.max(0.5, zoom), 2);
+                drawGraph();
+            });
+        });
+    </script>
+</body>
+
+</html>
